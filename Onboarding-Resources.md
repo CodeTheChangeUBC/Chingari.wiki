@@ -1,14 +1,14 @@
-# Tutorials:
+## Tutorials:
 Learning Ruby? https://rubymonk.com/
 Learning Rails? https://www.railstutorial.org/book/beginning
 
-# Setup:
+## Setup:
 # Installing Ruby & Rails
 curl -L https://get.rvm.io | bash -s stable --auto-dotfiles --autolibs=enable --rails
 # Installing all libraries
 bundle install
 
-# Common commands:
+## Common commands:
 ### Update your libraries:
 bundle update && bundle install
 
