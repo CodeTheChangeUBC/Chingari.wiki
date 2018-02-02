@@ -3,9 +3,9 @@ Learning Ruby? https://rubymonk.com/
 Learning Rails? https://www.railstutorial.org/book/beginning
 
 ## Setup:
-# Installing Ruby & Rails
+### Installing Ruby & Rails
 curl -L https://get.rvm.io | bash -s stable --auto-dotfiles --autolibs=enable --rails
-# Installing all libraries
+### Installing all libraries
 bundle install
 
 ## Common commands:
