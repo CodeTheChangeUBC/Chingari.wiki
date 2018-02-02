@@ -6,6 +6,8 @@ Learning Rails? https://www.railstutorial.org/book/beginning
 ## Setup:
 ### Installing Ruby & Rails
 curl -L https://get.rvm.io | bash -s stable --auto-dotfiles --autolibs=enable --rails
+### Set your default Ruby version
+rvm --default use 2.5.0
 ### Installing all libraries
 bundle install
 
