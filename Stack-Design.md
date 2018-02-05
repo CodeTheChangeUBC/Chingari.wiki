@@ -14,6 +14,8 @@
 
 **User-Login**: Either homemade, or possibly third-party (eg. Google or Facebook login)
 
+**User Profiles**: Homemade
+
 **Events**: Either homemade or possibly third-party (eg. Google Cal embed)
 
 ## Reach
@@ -26,3 +28,5 @@
 **User Involvement**: Need to log transactions for user-specific and aggregate user analytics
 
 **Messaging**: Will need further research of available APIs or homemade using actioncable
+
+**Search**: ElasticSearch fits well with Rails
