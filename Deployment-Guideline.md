@@ -13,6 +13,6 @@ Do not begin deployment until master branch is stable
 8. Run any pending migrations `rails db:migrate`
 9. Precompile any new assets `rails assets:precompile`
 10. Run test suite to ensure there are no regressions
-- If there are then revert to the last stable commit noted in step (3) `git reset --hard <commit_hash>
+- If there are then revert to the last stable commit noted in step (3) `git reset --hard <commit_hash>`
 - If you reverted, rerun steps (7) through (10)
 11. Start application server `sudo systemctl start unicorn.service`
