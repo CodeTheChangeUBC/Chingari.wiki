@@ -24,3 +24,10 @@ If you are adding a feature that requires a new service, create an installation 
 
 # Editing Production Data
 If your change requires modifying existing data in production, create an SQL script to do this and send it to the person responsible for deployment.
+
+# Debugging Production Issues
+Check the following logs:
+- Application Log `tail ~/rails_project/log/production.log`
+- Application Server `tail /var/log/unicorn/unicorn.log`
+- Web Server `tail var/log/nginx/access.log`
+- Web Server Errors `tail var/log/nginx/access.log`
