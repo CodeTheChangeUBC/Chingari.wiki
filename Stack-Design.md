@@ -1,32 +1,26 @@
 # General
-**Hosting**: Digital Ocean
+**Host**: Digital Ocean
 
 **Backend**: Rails
 
 **DB**: Something relational, probably Postgres
 
-**Frontend**: Something modular, probably Vue or React
+**Frontend**: Currently using Plain JS, plans to integrate Vue
 
 
 # Feature-Specific
 ## Core
-**Payment**: If no user-relation is needed, we can probably just setup a Stripe or Paypal embed for Mona
+**Payment**: Out of scope. Suggest Stripe
 
-**User-Login**: Either homemade, or possibly third-party (eg. Google or Facebook login)
-
-**User Profiles**: Homemade
-
-**Events**: Either homemade or possibly third-party (eg. Google Cal embed)
+**Authentication**: Locally Managed + Third Party Identity (Google + Facebook)
 
 ## Reach
-**File Storage**: For resource files, most likely Google drive
+**Document Storage**: Amazon S3
 
-**Communication**: Mail chimp for correspondence
+**Email**: Mail chimp for correspondence
 
-**Group access levels**: homemade
+**User Involvement**: Will create log table for (time, user_id, table, column, before, after)
 
-**User Involvement**: Need to log transactions for user-specific and aggregate user analytics
+**Messaging**: Out of scope. Suggest ActionCable
 
-**Messaging**: Will need further research of available APIs or homemade using actioncable
-
-**Search**: ElasticSearch fits well with Rails
+**Search**: Out of scope. Suggest ElasticSearch
