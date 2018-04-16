@@ -10,9 +10,9 @@ Do not merge or commit to master when someone is deploying.
 4. Shutdown application server `sudo systemctl stop unicorn.service`
 5. Pull changes from repository `git pull --rebase origin master`
 6. Merge any necessary conflicts, push any merges to master
-7. Install any new dependencies `bundle update && bundle install`
-8. Run any pending migrations `rails db:migrate`
-9. Precompile any new assets `rails assets:precompile`
+7. Install any new dependencies `RAILS_ENV=production bundle update` then `RAILS_ENV=production bundle install`
+8. Run any pending migrations `RAILS_ENV=production rails db:migrate`
+9. Precompile any new assets `RAILS_ENV=production rails assets:precompile`
 10. Run test suite to ensure there are no regressions
 - If there are then revert to the last stable commit noted in step (3) `git reset --hard <commit_hash>`
 - If database migrations were added, you may need to revert those explicity
@@ -27,7 +27,7 @@ If your change requires modifying existing data in production, create an SQL scr
 
 # Debugging Production Issues
 The following logs are good places to start if an error occurs:
-- Application Log `tail ~/rails_project/log/production.log`
-- Application Server `tail /var/log/unicorn/unicorn.log`
-- Web Server `tail /var/log/nginx/access.log`
-- Web Server Errors `tail /var/log/nginx/error.log`
+- Application Log `tail -n 100 ~/rails_project/log/production.log`
+- Application Server `sudo tail -n 100 /var/log/unicorn/unicorn.log`
+- Web Server `sudo tail -n 100 /var/log/nginx/access.log`
+- Web Server Errors `sudo tail -n 100 /var/log/nginx/error.log`
