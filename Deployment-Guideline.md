@@ -4,7 +4,7 @@ Do not begin any deployment until master branch is stable.
 Do not merge or commit to master when someone is deploying.
 
 # Deployment
-1. SSH into host environment (contact Jimmy for login credentials) `ssh <user>@<server>`
+1. SSH into host environment as `rails` (contact Mona for login credentials) `ssh <user>@<server>`
 2. Change to project root directory `cd ~/rails_project`
 3. Make a note of the commit hash of most recent commit locally `git log`
 4. Pull changes from repository `git pull --rebase origin master`
