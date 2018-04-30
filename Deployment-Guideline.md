@@ -12,7 +12,7 @@ Do not merge or commit to master when someone is deploying.
 6. Install any new dependencies `RAILS_ENV=production bundle update` then `RAILS_ENV=production bundle install`
 7. Run any pending migrations `RAILS_ENV=production rails db:migrate`
 8. Precompile any new assets `RAILS_ENV=production rails assets:precompile`
-9. Run test suite to ensure there are no regressions
+9. Run test suite `rails test` to ensure there are no regressions
 - If there are then revert to the last stable commit noted in step (3) `git reset --hard <commit_hash>`
 - If database migrations were added, you may need to revert those explicity
 - If you reverted, rerun steps (7) through (10)
